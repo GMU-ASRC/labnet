@@ -34,7 +34,7 @@
 | `netbird.autonomousrobotics.club` | Netbird   | `NETBIRD_DOMAIN`   |
 | `auth.autonomousrobotics.club`    | Authentik on asrc | NPM forward to `100.82.81.157:8083` |
 | `tasks.autonomousrobotics.club`   | Kaneo on asrc | NPM forward to `100.82.81.157:5173` |
-| `typst.autonomousrobotics.club`   | TypstDrive on asrc | NPM forward to `100.82.81.157:3000` |
+| `typst.autonomousrobotics.club`   | Typserif on asrc   | NPM forward to `100.82.81.157:3000` |
 | `git.autonomousrobotics.club`     | Forgejo on ugreen | NPM forward to `100.82.4.126:3001` |
 | `bucket.autonomousrobotics.club`  | RustFS on ugreen | NPM forward to `100.82.4.126:9000` |
 
@@ -55,7 +55,7 @@ VPN only names are records in the Netbird `robotics.lab` zone that point to the 
 1. Point DNS A records for `netbird.autonomousrobotics.club` and `auth.autonomousrobotics.club` to the public IP
 2. Open 22, 80, 443 and 3478/udp in the Oracle security list
 3. Allow the same ports in the host `iptables` rules
-4. `git clone <repo-url> ~/labnet`
+4. `git clone https://github.com/GMU-ASRC/labnet.git ~/labnet`
 5. `sudo bash ~/labnet/install.sh oracle`
 6. Set up NPM, see [npm](../stacks/npm.md)
 7. Add the proxy host for Authentik on asrc. Authentik moved to asrc because it did not fit

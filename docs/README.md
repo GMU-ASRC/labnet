@@ -19,7 +19,7 @@
 | `netbird.autonomousrobotics.club` | Netbird   | oracle |
 | `auth.autonomousrobotics.club`    | Authentik | asrc, through NPM on oracle |
 | `tasks.autonomousrobotics.club`   | Kaneo     | asrc, through NPM on oracle |
-| `typst.autonomousrobotics.club`   | TypstDrive | asrc, through NPM on oracle |
+| `typst.autonomousrobotics.club`   | Typserif   | asrc, through NPM on oracle |
 | `git.autonomousrobotics.club`     | Forgejo   | ugreen, through NPM on oracle |
 | `bucket.autonomousrobotics.club`  | RustFS S3 API | ugreen, through NPM on oracle |
 
@@ -46,7 +46,7 @@
 | [immich](stacks/immich.md)         | ugreen                   | Photo and video library              |
 | [kaneo](stacks/kaneo.md)           | asrc                     | Project and task board               |
 | [coder](stacks/coder.md)           | asrc                     | Development workspaces               |
-| [typstdrive](stacks/typstdrive.md) | asrc                     | Shared Typst document editor         |
+| [typserif](stacks/typstdrive.md)   | asrc                     | Shared Typst document editor         |
 | [astroswarm-worker](stacks/astroswarm-worker.md) | asrc            | AstroSwarm evaluation worker         |
 | [forgejo](stacks/forgejo.md)       | ugreen                   | Git hosting                          |
 | [beszel](stacks/beszel.md)         | hub on oracle, agent on all | Server and container monitoring   |

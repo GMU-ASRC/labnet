@@ -14,7 +14,7 @@ Server configurations and Docker stacks for the lab VPN network. An Oracle Cloud
 ## Quick start
 
 ```
-git clone <repo-url> ~/labnet
+git clone https://github.com/GMU-ASRC/labnet.git ~/labnet
 sudo bash ~/labnet/install.sh <name>
 ```
 

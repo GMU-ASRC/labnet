@@ -1,12 +1,14 @@
-# typstdrive
+# typserif
 
-TypstDrive, a shared editor for Typst documents.
+Typserif, a shared editor for Typst documents.
+
+The stack folder, database, bucket, `TYPSTDRIVE_*` variables and Authentik application keep the `typstdrive` name.
 
 | Item        | Value                                              |
 |-------------|----------------------------------------------------|
 | Server      | asrc                                               |
-| Image       | ghcr.io/sirblobby/typstdrive:latest                |
-| Container   | typstdrive                                         |
+| Image       | ghcr.io/sudotea/typserif:latest                    |
+| Container   | typserif                                           |
 | Source      | `servers/asrc/stacks/typstdrive`                   |
 | Database    | `typstdrive` in the central [database](database.md) on ugreen |
 | Files       | Bucket `typstdrive` in [RustFS](rustfs.md) on ugreen |
@@ -18,7 +20,7 @@ TypstDrive, a shared editor for Typst documents.
 
 | Host port                       | Container  | Container port | Protocol | Service | Exposure |
 |---------------------------------|------------|----------------|----------|---------|----------|
-| `TYPSTDRIVE_BIND_ADDRESS`:3000  | typstdrive | 3000           | tcp      | Web UI  | VPN      |
+| `TYPSTDRIVE_BIND_ADDRESS`:3000  | typserif   | 3000           | tcp      | Web UI  | VPN      |
 
 ## Environment
 
@@ -31,9 +33,9 @@ TypstDrive, a shared editor for Typst documents.
 | S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY | `.env` | RustFS access key for the `typstdrive` bucket, created in the RustFS console |
 | SMTP_PROVIDER, SMTP_USERNAME, SMTP_PASSWORD, SMTP_FROM | `.env` | Email, `google` with a Gmail address and app password |
 
-`compose.yaml` also sets `TRUST_PROXY_HEADERS=true`, so TypstDrive sees visitor addresses from NPM, and the Authentik provider (`OIDC_PROVIDERS=authentik`, issuer, `OIDC_AUTHENTIK_TRUST_EMAIL=true`).
+`compose.yaml` also sets `TRUST_PROXY_HEADERS=true`, so Typserif sees visitor addresses from NPM, and the Authentik provider (`OIDC_PROVIDERS=authentik`, issuer, `OIDC_AUTHENTIK_TRUST_EMAIL=true`).
 
-The whole `.env` is passed to the container, so email and sign-in provider secrets from the TypstDrive `example.env` can be added to `/opt/stacks/typstdrive/.env`. They are kept on update.
+The whole `.env` is passed to the container, so email and sign-in provider secrets from the Typserif `example.env` can be added to `/opt/stacks/typstdrive/.env`. They are kept on update.
 
 ## Setup
 
@@ -54,7 +56,7 @@ In Authentik create an application with slug `typstdrive` and an OAuth2/OpenID p
 | Signing key  | `authentik Self-signed Certificate`                                      |
 | Scopes       | `openid`, `email`, `profile`                                             |
 
-Put the client ID and secret in `/opt/stacks/typstdrive/.env`. In TypstDrive, Site Settings, Security, Authentication shows the exact callback URL and has the "Create accounts on first sign-in" switch.
+Put the client ID and secret in `/opt/stacks/typstdrive/.env`. In Typserif, Site Settings, Security, Authentication shows the exact callback URL and has the "Create accounts on first sign-in" switch.
 
 ## Backups
 

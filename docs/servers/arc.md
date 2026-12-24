@@ -23,7 +23,7 @@
 ## Setup
 
 1. Install the NVIDIA driver and reboot, see [GPU](../gpu.md)
-2. `git clone <repo-url> ~/labnet`
+2. `git clone https://github.com/GMU-ASRC/labnet.git ~/labnet`
 3. `sudo bash ~/labnet/install.sh arc`
 4. Join the VPN: `sudo netbird up --management-url https://netbird.autonomousrobotics.club --setup-key <key>`
 5. In the Netbird dashboard add an A record `d1` in the `robotics.lab` zone that points to the oracle Netbird IP

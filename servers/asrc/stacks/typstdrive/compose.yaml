@@ -1,7 +1,7 @@
 services:
-  typstdrive:
-    image: ghcr.io/sirblobby/typstdrive:latest
-    container_name: typstdrive
+  typserif:
+    image: ghcr.io/sudotea/typserif:latest
+    container_name: typserif
     restart: unless-stopped
     env_file:
       - .env

@@ -19,13 +19,13 @@
 | 8083 | tcp      | Authentik | VPN, Netbird IP only               |
 | 5173 | tcp      | Kaneo    | VPN, Netbird IP only                |
 | 8005 | tcp      | Coder    | VPN, Netbird IP only                |
-| 3000 | tcp      | TypstDrive | VPN, Netbird IP only              |
+| 3000 | tcp      | Typserif   | VPN, Netbird IP only              |
 | 45876 | tcp     | Beszel agent | LAN, VPN                        |
 
 ## Setup
 
 1. Install the NVIDIA driver and reboot, see [GPU](../gpu.md)
-2. `git clone <repo-url> ~/labnet`
+2. `git clone https://github.com/GMU-ASRC/labnet.git ~/labnet`
 3. `sudo bash ~/labnet/install.sh asrc`
 4. Join the VPN: `sudo netbird up --management-url https://netbird.autonomousrobotics.club --setup-key <key>`
 

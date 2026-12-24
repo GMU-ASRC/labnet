@@ -30,7 +30,7 @@ pages:
               - title: Kaneo
                 url: https://tasks.autonomousrobotics.club
                 icon: https://tasks.autonomousrobotics.club/favicon.ico
-              - title: TypstDrive
+              - title: Typserif
                 url: https://typst.autonomousrobotics.club
                 icon: si:typst
               - title: Coder
@@ -77,7 +77,7 @@ pages:
                   - title: Cloudflare
                     url: https://dash.cloudflare.com
                   - title: Lab Net repository
-                    url: https://github.com/SirBlobby/labnet
+                    url: https://github.com/GMU-ASRC/labnet
               - title: Docs
                 links:
                   - title: Netbird
@@ -88,8 +88,8 @@ pages:
                     url: https://beszel.dev
                   - title: Coder
                     url: https://coder.com/docs
-                  - title: TypstDrive
-                    url: https://sirblobby.github.io/TypstDrive/
+                  - title: Typserif
+                    url: https://sudotea.github.io/Typserif/
                   - title: Typst
                     url: https://typst.app/docs
                   - title: Forgejo
@@ -161,7 +161,7 @@ pages:
                 url: http://coder.robotics.lab
                 check-url: http://${ASRC_HOST}:8005/healthz
                 icon: si:coder
-              - title: TypstDrive
+              - title: Typserif
                 url: https://typst.autonomousrobotics.club
                 check-url: http://${ASRC_HOST}:3000
                 icon: si:typst

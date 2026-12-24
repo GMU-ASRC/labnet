@@ -84,7 +84,7 @@ If the Netbird IP is not `100.82.4.126`, update it in `servers/ugreen/server.env
 
 ```
 cd /volume1/docker
-git clone https://github.com/SirBlobby/labnet.git
+git clone https://github.com/GMU-ASRC/labnet.git
 sudo bash /volume1/docker/labnet/install.sh ugreen
 ```
 
